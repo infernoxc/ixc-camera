@@ -1,8 +1,33 @@
+<div align="center">
+
 # IXC Camera
 
-A lightweight, local-first webcam enhancer for Windows 11. IXC Camera takes a normal webcam, applies image correction and optional face-aware effects, and exposes the result as a system camera called **IXC Camera**. Standard Windows camera apps can then select it like any hardware camera.
+**A free, lightweight webcam enhancer for Windows 11.** It adds a camera called **IXC Camera** that Windows apps can pick like any webcam.<br>
+No driver, no cloud, no account.
 
-> **Status: v0.10.0 (all 14 build phases done, redesigned control panel; low-end hardware and Zoom/Teams/Discord still to be verified by users).** After installing, open **IXC Camera** from the desktop or Start Menu: it opens straight to the live preview with every feature on its own switch. Processing is CPU-first (SSE2); only digital zoom/crop moves to the GPU, and only when measured faster on your PC. **IXC Camera works as a selectable system camera** in Media Foundation and DirectShow apps and applies your picture settings (colour, tone, sharpness, mirror, digital zoom), adjusted live from the app. **Smooth motion** keeps the full frame rate in low light. Optional **face tracking** (libfacedetection) runs in the background within a CPU budget; built-in effects (Blush Tone, Basic Beauty, Portrait, colour and light looks) use it. Install with `IXC-Camera-Setup-x64.exe` (built by the release preset; see docs/installer.md). See [CHANGELOG.md](CHANGELOG.md), [docs/compatibility.md](docs/compatibility.md) and [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md).
+<a href="https://github.com/infernoxc/ixc-camera/releases/latest/download/IXC-Camera-Setup-x64.exe"><img src="docs/download.svg" width="440" alt="Download IXC Camera for Windows 11"></a>
+
+Version 0.15.0, 4 MB, Windows 11 (64-bit). [All versions](https://github.com/infernoxc/ixc-camera/releases)
+
+</div>
+
+## How to install
+
+1. Press **Download IXC Camera** above, then double-click `IXC-Camera-Setup-x64.exe`.
+2. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. The installer is not code-signed yet.
+3. Click **Yes** when Windows asks for permission, and let the setup finish. It offers to open IXC Camera.
+4. In the app you want to use (for example OBS or your browser), choose **IXC Camera** as the camera.
+
+To remove it: **Settings > Apps > Installed apps > IXC Camera > Uninstall**.
+
+## What you get
+
+- Picture controls: colour, tone, sharpness, mirror and digital zoom, changed live.
+- A **frame editor** to move and crop the picture, and auto-framing that follows your face.
+- **Smooth motion** keeps the full frame rate in dim rooms.
+- Optional face tracking and effects, including background blur and Blush Tone.
+
+**Still to be verified by users:** low-end hardware, and Zoom, Teams and Discord. See [Known limitations](KNOWN_LIMITATIONS.md), [Compatibility](docs/compatibility.md) and the [Changelog](CHANGELOG.md).
 
 ## Design goals
 
